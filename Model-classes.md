@@ -1,6 +1,6 @@
 # `TreeModel`
 
-# `BaselineEmisssions`
+# `EmissionsBaseline`
 
 # `Climate`
 
