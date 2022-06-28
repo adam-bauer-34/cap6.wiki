@@ -4,4 +4,4 @@ Here is a flowchart for the various objects in the model and a model overview, w
 ![TCREZClimate model flow chart.](https://i.imgur.com/LqbCqRs.jpg)
 
 # Model overview
-And here it is .. 
+TCREZClimate is a dynamical carbon pricing model...
