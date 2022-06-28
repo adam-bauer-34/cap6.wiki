@@ -1,17 +1,31 @@
-# `TreeModel`
+# Model structure
 
-# `EmissionsBaseline`
+## `TreeModel`
 
-# `Climate`
+# Climate and emissions
 
-# `Cost`
+## `Climate`
 
-# `Damage`
+## `EmissionsBaseline`
 
-# `DamageSimulation`
+# Economics 
 
-# `EZUtility`
+## `Cost`
 
-# `GeneticAlgorithm`
+## `Damage`
 
-# `GradientDescent`
+## `DamageSimulation`
+
+## `EZUtility`
+
+# Optimization
+
+## `GeneticAlgorithm`
+
+## `GradientDescent`
+
+# Analysis scripts
+
+## `OutputUnpacker`
+
+## `TreeDiagram`
