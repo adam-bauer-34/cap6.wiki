@@ -8,3 +8,15 @@ Welcome to the TCREZClimate wiki! This documentation will hopefully give users a
     3. Isolating a particular damage function
 
 Feel free to reach out to Adam (adammb4 [at] illinois [dot] edu), Cristi (cristi [at] illinois [dot] edu) or Gernot (gwagner [at] gwagner.com) with any questions or congratulations on our work. (We'd prefer the later.) 
+
+### Summary
+blah
+
+### Install
+bluh
+
+### Usage guide
+blih
+
+### MIT License
+bloh
