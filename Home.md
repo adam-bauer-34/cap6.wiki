@@ -12,7 +12,8 @@ The final page outlines some example implementations that were highlighted in ou
 2. CRRA preferences
 3. Isolating a particular damage function
 
-Feel free to reach out to Adam (adammb4 [at] illinois [dot] edu), Cristi (cristi [at] illinois [dot] edu) or Gernot (gwagner [at] gwagner [dot] com) with any questions or congratulations on our work. (We'd prefer the later.) 
+# Contact
+Is something unclear? Did we miss something? Want to tell us how awesome our work is? Feel free to reach out to Adam (adammb4 [at] illinois [dot] edu), Cristi (cristi [at] illinois [dot] edu) or Gernot (gwagner [at] gwagner [dot] com) with any questions or congratulations on our work.
 
 # MIT License
 Copyright 2022, Adam Michael Bauer, Cristian Proistosescu, and Gernot Wagner.
