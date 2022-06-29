@@ -12,7 +12,7 @@ The final page outlines some example implementations that were highlighted in ou
 2. CRRA preferences
 3. Isolating a particular damage function
 
-Feel free to reach out to Adam (adammb4 [at] illinois [dot] edu), Cristi (cristi [at] illinois [dot] edu) or Gernot (gwagner [at] gwagner.com) with any questions or congratulations on our work. (We'd prefer the later.) 
+Feel free to reach out to Adam (adammb4 [at] illinois [dot] edu), Cristi (cristi [at] illinois [dot] edu) or Gernot (gwagner [at] gwagner [dot] com) with any questions or congratulations on our work. (We'd prefer the later.) 
 
 # MIT License
 Copyright 2022, Adam Michael Bauer, Cristian Proistosescu, and Gernot Wagner.
@@ -22,4 +22,3 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
